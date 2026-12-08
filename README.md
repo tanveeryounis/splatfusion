@@ -10,15 +10,6 @@ Tanveer Younis, Dawar Khan, and Zhanglin Cheng — International Conference on 3
 
 SplatFusion addresses 3D scene completion from two or three wide-baseline input images with limited overlap. It combines an initial Gaussian scene representation with pretrained video diffusion priors. Scene-consistent temporal guidance aligns generated views with the evolving 3D geometry, and the resulting views are used to refine the scene. The diffusion model is not retrained or fine-tuned; the Gaussian representation is optimized per scene.
 
-
-This repository contains the academic project website and its demonstration assets (`index.html` and `static/`). It does not contain the reconstruction or training implementation.
-
-To preview the website locally, run the following command from the repository root and open `http://localhost:8000`:
-
-```sh
-python -m http.server 8000
-```
-
 ## Citation
 
 ```bibtex
